@@ -1,0 +1,18 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 1100">
+  <rect width="900" height="1100" fill="#f3e8e3"/>
+  <circle cx="450" cy="450" r="205" fill="#ead1d0"/>
+  <g fill="#c98292">
+    <ellipse cx="450" cy="300" rx="72" ry="124"/>
+    <ellipse cx="450" cy="600" rx="72" ry="124"/>
+    <ellipse cx="300" cy="450" rx="124" ry="72"/>
+    <ellipse cx="600" cy="450" rx="124" ry="72"/>
+    <ellipse cx="344" cy="344" rx="78" ry="118" transform="rotate(-45 344 344)"/>
+    <ellipse cx="556" cy="556" rx="78" ry="118" transform="rotate(-45 556 556)"/>
+    <ellipse cx="556" cy="344" rx="78" ry="118" transform="rotate(45 556 344)"/>
+    <ellipse cx="344" cy="556" rx="78" ry="118" transform="rotate(45 344 556)"/>
+  </g>
+  <circle cx="450" cy="450" r="82" fill="#e8bd7a"/>
+  <path d="M450 655c-18 150-10 237 0 330" fill="none" stroke="#79927d" stroke-width="24" stroke-linecap="round"/>
+  <path d="M450 815c-85-97-174-84-213-32 84 78 151 82 213 32m2 92c70-90 159-86 206-32-82 75-148 84-206 32" fill="#9caf91"/>
+  <text x="450" y="1060" text-anchor="middle" fill="#755a56" font-family="Georgia,serif" font-size="38">bloomora</text>
+</svg>
